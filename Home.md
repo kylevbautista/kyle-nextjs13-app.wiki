@@ -1,5 +1,4 @@
 # Welcome to the kyle-nextjs13-app wiki!
-<br/><br/>
 ## This app is to help me gain a better understanding of 
 - Serverless Architecture
 - React 18's new features (Server Components, Streaming)
