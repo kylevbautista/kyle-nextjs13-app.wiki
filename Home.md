@@ -13,7 +13,7 @@ Next Auth
   - Used to allow OAuth Sign in and personalized data for users
 ### Client
 - React
-- useSWR/React Query/Apollo Client (TBD)
+- useSWR || React Query || Apollo Client (TBD)
   - Used to manage server state for user specific data
 
  
