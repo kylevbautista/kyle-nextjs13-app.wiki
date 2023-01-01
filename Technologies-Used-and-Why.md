@@ -6,7 +6,7 @@
 - **Apollo Server**
   - Main API for user related data
   - Also used as the backend for frontend(bff) for certain data calls
-  - I am used to/familiar with Apollo GraphQL Server, so I decided to go with this instead of a simple rest api
+  - I am used to/familiar with Apollo GraphQL Server, so I decided to go with this instead of creating a REST API
 - **MongoDB**
   - NoSql db made it simple and quick to store data already in JSON format
   - Free tier perfect for my needs.
