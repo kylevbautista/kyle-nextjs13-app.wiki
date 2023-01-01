@@ -11,5 +11,5 @@
   - Server Components by default with Streaming by default with loading.jsx|tsx file
     - getServerSideProps enabled by default no need to call this function anymore. 
 
-## Links to Relevant Pages:
-- [Technologies Used and Why](https://github.com/kylevbautista/kyle-nextjs13-app/wiki/Technologies-Used-and-Why)
+# Links to Relevant Pages:
+- ## [Technologies Used and Why](https://github.com/kylevbautista/kyle-nextjs13-app/wiki/Technologies-Used-and-Why)
