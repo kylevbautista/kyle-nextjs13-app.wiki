@@ -1,6 +1,6 @@
 Welcome to the kyle-nextjs13-app wiki!
 
-## Technologies Used:
+### Technologies Used:
 Server
 - SSR
   - React
