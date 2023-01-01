@@ -16,7 +16,7 @@
   - Used to allow OAuth Sign in and personalized data for users
 ### Client
 - **React 18**
-- TailwindCSS
+- **TailwindCSS**
   - Handles Styling Components.
   - Uniform way of styling via class names with all the normal customizability of CSS. This helps create a standard for devs and an easy to developing a design system.
   - There is an initial, not so step, learning curve. But once learned, styling become fast, easy, and daresay, even fun now.
