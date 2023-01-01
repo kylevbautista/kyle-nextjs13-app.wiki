@@ -1,21 +1,21 @@
 # Technologies Used:
 ### Server
 - SSR
-  - React 18
-  - NextJs creates a nodejs express server for handling React Server Side Rendering
-- Apollo Server
+  - **React 18**
+  - **NextJs** creates a nodejs express server for handling React Server Side Rendering
+- **Apollo Server**
   - Main API for user related data
   - Also used as the backend for frontend(bff) for certain data calls
   - I am used to/familiar with Apollo GraphQL Server, so decided to go with this instead of a simple rest api
-- MongoDB
+- **MongoDB**
   - NoSql db made it simple and quick to store data already in JSON format
   - Free tier perfect for my needs.
   - May migrate to Postgres db in the future.
-- Next Auth
+- **NextAuth**
   - Handles OAuth Signin and user creation without having to manually deal with JWT's, and session handling.
   - Used to allow OAuth Sign in and personalized data for users
 ### Client
-- React 18
-- useSWR || React Query || Apollo Client (TBD)
+- **React 18**
+- **useSWR** || **React Query** || **Apollo Client** (TBD)
   - Used to manage server state for user specific data
   - Starting off with useSWR but looks like React Query has better dev tools and a bigger community with the same features as useSWR
