@@ -16,6 +16,9 @@
   - Used to allow OAuth Sign in and personalized data for users
 ### Client
 - **React 18**
+- TailwindCSS
+  - Handles Styling Components.
+  - Initial not so step learning curve. But once learned, styling become fast, easy, and daresay even fun now.
 - **useSWR** || **React Query** || **Apollo Client** (TBD)
   - Used to manage/sync server state with client state for user specific data, as well as handle client side caching and revalidating data.
   - Starting off with useSWR since very simple and quick to get setup for my needs.
