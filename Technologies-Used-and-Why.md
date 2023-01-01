@@ -6,6 +6,7 @@
 - Apollo Server
   - Main API for user related data
   - Also used as the backend for frontend(bff) for certain data calls
+  - I am used to Apollo GraphQL, so decided to go with this instead of a simple rest api
 - MongoDB
   - NoSql db made it simple and quick to store data already in JSON format
   - Free tier perfect for my needs.
@@ -17,3 +18,4 @@
 - React 18
 - useSWR || React Query || Apollo Client (TBD)
   - Used to manage server state for user specific data
+  - Starting off with useSWR but looks like React Query has better dev tools and a bigger community with the same features as useSWR
