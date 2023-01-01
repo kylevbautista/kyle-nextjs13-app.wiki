@@ -18,7 +18,8 @@
 - **React 18**
 - TailwindCSS
   - Handles Styling Components.
-  - Initial not so step learning curve. But once learned, styling become fast, easy, and daresay even fun now.
+  - Uniform way of styling via class names with all the normal customizability of CSS. This helps create a standard for devs and an easy to developing a design system.
+  - There is an initial, not so step, learning curve. But once learned, styling become fast, easy, and daresay, even fun now.
 - **useSWR** || **React Query** || **Apollo Client** (TBD)
   - Used to manage/sync server state with client state for user specific data, as well as handle client side caching and revalidating data.
   - Starting off with useSWR since very simple and quick to get setup for my needs.
