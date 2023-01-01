@@ -6,6 +6,10 @@
 - Apollo Server
   - Main API for user related data
   - Also used as the backend for frontend(bff) for certain data calls
+- MongoDB
+  - NoSql db made it simple and quick to store data already in JSON format
+  - Free tier perfect for my needs.
+  - May migrate to Postgres db in the future.
 Next Auth
   - Handles OAuth Signin and user creation without having to manually deal with JWT's, and session handling.
   - Used to allow OAuth Sign in and personalized data for users
