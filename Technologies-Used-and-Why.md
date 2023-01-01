@@ -17,6 +17,6 @@
 ### Client
 - **React 18**
 - **useSWR** || **React Query** || **Apollo Client** (TBD)
-  - Used to manage/sync server state with client state for user specific data
+  - Used to manage/sync server state with client state for user specific data, as well as handle client side caching data.
   - Starting off with useSWR since very simple and quick to get setup for my needs.
   - However it looks like React Query has better dev tools and a bigger community with the same features as useSWR, just a little bit more learning to do with all the features it provides
