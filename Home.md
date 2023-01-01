@@ -1,7 +1,7 @@
 Welcome to the kyle-nextjs13-app wiki!
 
 # Technologies Used:
-###Server
+### Server
 - SSR
   - React
   - NextJs creates a nodejs express server for handling React Server Side Rendering
@@ -11,7 +11,7 @@ Welcome to the kyle-nextjs13-app wiki!
 Next Auth
   - Handles OAuth Signin and user creation without having to manually deal with JWT's, and session handling.
   - Used to allow OAuth Sign in and personalized data for users
-###Client
+### Client
 - React 
 
  
